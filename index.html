@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile 🎀 นางสาว สุมิตรา พันธุ์วิวัฒธนา</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Mali', cursive;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffe4ec;
+            background-image: url('bg-melody.jpg');
+            background-repeat: repeat;
+            background-size: 360px auto;
+            color: #5c3a47;
+        }
+        .profile-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(6px);
+            width: 100%;
+            max-width: 480px;
+            border-radius: 32px;
+            padding: 35px 28px;
+            text-align: center;
+            border: 4px dashed #ff85b3;
+            box-shadow: 0 14px 35px rgba(255, 105, 165, 0.28);
+        }
+        .ribbon-badge {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff66a3, #ff99c2);
+            color: #fff;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 6px 18px;
+            border-radius: 20px;
+            margin-bottom: 18px;
+            box-shadow: 0 4px 10px rgba(255, 102, 163, 0.3);
+        }
+        .avatar-wrapper {
+            width: 155px;
+            height: 155px;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            padding: 6px;
+            background: linear-gradient(135deg, #ff66a3, #ffb3d1);
+            box-shadow: 0 8px 20px rgba(255, 102, 163, 0.35);
+        }
+        .avatar-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #fff;
+            background-color: #fff0f5;
+            display: block;
+        }
+        .full-name {
+            font-size: 23px;
+            font-weight: 700;
+            color: #d81b60;
+            margin: 0 0 22px;
+            line-height: 1.4;
+        }
+        .info-box {
+            background: #fff5f8;
+            border: 2px solid #ffc2d9;
+            border-radius: 22px;
+            padding: 18px 20px;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 15.5px;
+            line-height: 1.6;
+        }
+        .info-icon {
+            font-size: 20px;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+        .info-label {
+            font-weight: 700;
+            color: #c2185b;
+            display: block;
+            font-size: 14px;
+        }
+        .info-value {
+            color: #4a3540;
+            font-weight: 600;
+            word-break: break-word;
+        }
+        .phone-link {
+            color: #4a3540;
+            text-decoration: none;
+            border-bottom: 1.5px dashed #ff80ab;
+        }
+        .phone-link:hover {
+            color: #d81b60;
+        }
+        .footer-note {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #b0788e;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="ribbon-badge">🎀 Personal Profile 🎀</div>
+
+        <div class="avatar-wrapper">
+            <img src="profile.jpg" alt="นางสาว สุมิตรา พันธุ์วิวัฒธนา" class="avatar-img">
+        </div>
+
+        <h1 class="full-name">🎀 นางสาว สุมิตรา พันธุ์วิวัฒธนา 🎀</h1>
+
+        <div class="info-box">
+            <div class="info-item">
+                <span class="info-icon">📞</span>
+                <div>
+                    <span class="info-label">เบอร์โทรศัพท์</span>
+                    <a href="tel:0844177341" class="info-value phone-link">0844177341</a>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="info-icon">🏠</span>
+                <div>
+                    <span class="info-label">ที่อยู่</span>
+                    <span class="info-value">
+                        169/8 หมู่15 ห้องแถวข้างปั๊มกำนันนก<br>
+                        ตำบลคูบัว อำเภอเมือง จังหวัดราชบุรี<br>
+                        รหัสไปรษณีย์ 70000
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-note">🌸 My Melody Theme 🌸</div>
+    </div>
+
+</body>
+</html>
